@@ -29,7 +29,7 @@ New to Poppy? Start with the overview, then explore an example before diving int
 - [Personal Agent Protocol](https://personalagentprotocol.org) - Explore the official home and interactive walkthroughs with fictional companies.
 - [Protocol Introduction](https://personalagentprotocol.org/docs/introduction) - Learn the goals, access controls, and design principles.
 - [Releasing Personal Agent Protocol 1.0](https://sierra.ai/blog/releasing-poppy) - Read Sierra's release announcement, including its reports of Shopify's rollout, support in Meta's Muse, and new design partners.
-- [Official Video Tutorials](https://personalagentprotocol.org/docs/videos) - Watch short introductions to discovery, sign-in, conversations, MCP, and browsing; videos may lag behind the specification.
+- [Official Video Tutorials](https://personalagentprotocol.org/docs/videos) - Watch short introductions to discovery, sign-in, conversations, MCP, browsing, and Operations; videos may lag behind the specification.
 
 <a id="developer-guides"></a>
 
