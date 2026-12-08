@@ -43,6 +43,7 @@ New to Poppy? Start with the overview, then explore an example before diving int
 - [Operations Extension](https://personalagentprotocol.org/docs/1.0/extensions/operations) - Follow the optional version 3 flow for approving exact action terms and retrying requests with protection against duplicate execution.
 - [Official Company Implementation Kit](https://personalagentprotocol.org/kit/company) - Build company-side Poppy 1.0 support with a coding-agent skill and validator; some requirements need manual review.
 - [UCP Extension](https://personalagentprotocol.org/docs/1.0/extensions/ucp) - Use the optional version 1 extension to connect Poppy discovery and sign-in with UCP shopping, checkout, and conversations.
+- [Browser Control Extension](https://personalagentprotocol.org/docs/1.0/extensions/browser-control) - Use the optional version 1 extension to mark website steps for the user and hand over browser control; controller signals do not prove who performed an action.
 
 <a id="community-sdks-and-integrations"></a>
 
