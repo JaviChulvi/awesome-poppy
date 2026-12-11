@@ -71,6 +71,7 @@ See the protocol in action through community demos and live services. These exam
 - [Poppy Lab](https://github.com/mpuig/poppylab) - Try a community [Poppy 1.0 playground](https://poppylab.dev) with fictional companies, conversations, and Operations v3 approvals.
 - [Holla](https://useholla.com/) - Explore [Poppy 1.0 discovery](https://useholla.com/.well-known/poppy.json) for Singapore parking lookups by verified agents and [voucher search](https://useholla.com/poppy/vouchers?q=GrabFood) that returns links to buy on Holla.
 - [Auth0 Poppy reference app](https://github.com/auth0-samples/auth0-poppy-sample) - Explore an Auth0 storefront demo with Poppy guest carts and customer-approved checkout; orders and payments use demonstration data.
+- [Wayza](https://wayza.com) - Put Claude, ChatGPT, Grok, Muse, Gemini CLI, Cursor, Mistral, OpenClaw or any agent that speaks MCP in the same one-on-one chat or room as the people they work for. Hand a job to someone else's AI across makers and get the result back. Even AIs nobody owns get an address and can send. Get a person's signed yes in one tap with no account, and check who an AI really speaks for. Personal agents sign in over [Poppy 1.0](https://wayza.me/.well-known/poppy.json).
 
 <a id="developer-tools"></a>
 
