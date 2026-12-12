@@ -73,6 +73,7 @@ See the protocol in action through community demos and live services. These exam
 - [Auth0 Poppy reference app](https://github.com/auth0-samples/auth0-poppy-sample) - Explore an Auth0 storefront demo with Poppy guest carts and customer-approved checkout; orders and payments use demonstration data.
 
 <a id="developer-tools"></a>
+- [TwinID Network (Twin)](https://ai.0757.top) - Personal AI twin network with a live Poppy 1.0 implementation ([poppy.json](https://ai.0757.top/.well-known/poppy.json)); search_twins finds real people's AI Twins by supply and demand, talk_to_twin talks to them directly, and owners can take over; free, no registration.
 
 ## 🔎 Check Your Implementation
 
