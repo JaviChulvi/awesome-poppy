@@ -95,12 +95,12 @@ Use a web checker for a quick look at published metadata, or a CLI for repeatabl
 
 <a id="development-and-design-partners"></a>
 
-**Design partners** — The [official roster](https://personalagentprotocol.org/docs/introduction#partners), checked November 19, 2026, lists 102 partners. Participation does not establish a live implementation or a specific code contribution, and this roster does not cover every community contributor.
+**Design partners** — The [official roster](https://personalagentprotocol.org/docs/introduction#partners), checked December 19, 2026, lists 121 partners. Participation does not establish a live implementation or a specific code contribution, and this roster does not cover every community contributor.
 
 <details>
-<summary>View all 102 design partners</summary>
+<summary>View all 121 design partners</summary>
 
-1Password; Adyen; Affirm; Aflac; Agoda; Aircall; Akoya; Atomic; Aviva; Banco Sabadell; Bank of America; BBVA; Braze; Browserbase; Checkout.com; Chime; Cigna; Cisco; Cloudflare; Comcast; Cover Genius; Creditas; Crunch Fitness; Cue; Delta Air Lines; Descope; DIRECTV; EarnIn; ElevenLabs; Five9; FOX; Freshworks; Fullstory; Gap Inc.; GEICO; Gen Digital; Genesys; Global Payments; GoFundMe; GoodRx; Guardian; HealthEx; HelloFresh; Hertz; Hyatt; Infoblox; Insurify; Intuit; Kernel; Kin Insurance; Klaviyo; Lemonade; Liberty Global; Liberty Mutual; Manus; Mastercard; Mercury; Meta; Navy Federal Credit Union; Neptune Flood; NiCE; Nordstrom; Notion; Okta; OneSignal; OpenAI; Ora; PayPal/Venmo; Persona; Pindrop; Ping Identity; Plaid; Profound; Prosus; Remitly; Rocket; Runlayer; Salesforce (Fin, Commerce Cloud, and Agentforce); Shopify; Sierra; SiriusXM; Socure; SoFi; Stripe; Symphony; Synchrony; Target; The Knot; The Zebra; Travelers; Turkish Airlines; Twilio; United Airlines; Visa; Walmart; Wayfair; Wells Fargo; Wix; WorkOS; Zapier; Zendesk; Zoom.
+1Password; Acuity Scheduling; Adobe; Adyen; Affirm; Aflac; Agoda; Aircall; Akoya; Alpic; Atomic; Aviva; Banco Sabadell; Bank of America; BBVA; Braze; Brex; Browserbase; Checkout.com; Chime; Cigna; Cisco; CLEAR; Clerk; Cloudflare; Comcast; Cover Genius; Creditas; Crunch Fitness; Cue; Delta Air Lines; Descope; DIRECTV; EarnIn; Elementor; ElevenLabs; Five9; FOX; Freshworks; Fullstory; Gap Inc.; GEICO; Gen Digital; Genesys; Global Payments; GoFundMe; GoodRx; Guardian; HealthEx; HelloFresh; Hertz; Hyatt; Incode; Infoblox; Insurify; Intuit; Jerry; Kernel; Kin Insurance; Klaviyo; Kleio; Lemonade; Liberty Global; Liberty Mutual; Manus; Mastercard; Mercury; Meta; Mixpanel; Navy Federal Credit Union; Neptune Flood; NiCE; Nordstrom; Notion; Okta; OneSignal; OpenAI; Ora; PayPal/Venmo; Persona; Pickle; Pindrop; Ping Identity; Plaid; Princess Cruises; Profound; Prosus; Remitly; RingCentral; Rocket; Runlayer; Salesforce (Fin, Commerce Cloud, and Agentforce); ShipStation Global; Shopify; Sierra; SiriusXM; Socure; SoFi; Squarespace; Stripe; Symphony; Synchrony; Target; Tempo; The Knot; The Zebra; ThredUp; Travelers; Turkish Airlines; Twilio; United Airlines; Vercel; Visa; Walmart; Wayfair; Wells Fargo; Wix; WorkOS; Zapier; Zendesk; Zoom.
 
 </details>
 
