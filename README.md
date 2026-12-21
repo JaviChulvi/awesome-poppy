@@ -92,6 +92,7 @@ Use a web checker for a quick look at published metadata, or a CLI for repeatabl
 - [Official Poppy Repository](https://github.com/personal-agent-protocol/personal-agent-protocol) - Browse the specification, documentation website, company implementation kit, revision history, and issues.
 - [Roadmap](https://personalagentprotocol.org/docs/introduction#open-topics) - Follow open protocol work and the planned removal of transitional Mediated Sign-In on March 17, 2027; Direct Sign-In is preferred.
 - [Assertion Sign-In RFC](https://personalagentprotocol.org/docs/rfcs/assertion-sign-in) - Review a proposed sign-in flow using trusted issuer assertions against the 1.1 draft; it is not part of the specification.
+- [Draft Operations Requirements](https://personalagentprotocol.org/docs/1.1/extensions/operations#requirements) - Follow proposed one-time-code requirements for operation approvals in the in-progress Poppy 1.1 draft.
 
 <a id="development-and-design-partners"></a>
 
