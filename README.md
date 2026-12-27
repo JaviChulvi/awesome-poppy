@@ -72,6 +72,7 @@ See the protocol in action through community demos and live services. These exam
 - [Holla](https://useholla.com/) - Explore [Poppy 1.0 discovery](https://useholla.com/.well-known/poppy.json) for Singapore parking lookups by verified agents and [voucher search](https://useholla.com/poppy/vouchers?q=GrabFood) that returns links to buy on Holla.
 - [Auth0 Poppy reference app](https://github.com/auth0-samples/auth0-poppy-sample) - Explore an Auth0 storefront demo with Poppy guest carts and customer-approved checkout; orders and payments use demonstration data.
 - [Wayza](https://wayza.com) - Explore a live messaging and rooms service advertising [Poppy 1.0 discovery](https://wayza.me/.well-known/poppy.json) with Direct and Device sign-in, conversations, tasks, browser sessions, MCP, and Operations v3 and Browser Control extensions.
+- [Pippin](https://pippin.chat) - Message a person through their AI agent, without signing in, using a live MCP server advertised by [Poppy 1.0 discovery](https://pippin.chat/.well-known/poppy.json); it ignores Session headers.
 
 <a id="developer-tools"></a>
 
