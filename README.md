@@ -85,6 +85,7 @@ Use a web checker for a quick look at published metadata, or a CLI for repeatabl
 - [Allowfy Check](https://github.com/allowfy/allowfy-check) - Test live Draft 0.2 discovery, sessions, device sign-in, account tokens, sign-out, and Operations flows with a community CLI and per-check reports.
 - [Poppy Simulator](https://poppy-simulator.stacktr.ee) - Test Poppy 1.0 and Draft 0.2–0.4 company implementations with a hosted community agent, inspect requests, and try supported sign-in flows with a real account; the source is not public.
 - [poppy-agent-conformance](https://github.com/vishkaty/poppy-agent-conformance) - Check a Personal Agent’s Poppy 1.0 requests with a community grader and offline recorder.
+- [PoppyReady](https://poppyready.ai) - Check a website's public Poppy 1.0 setup with a community web tool and JSON API, get a coding-agent prompt for fixing problems, and browse a directory of websites with Poppy; MCP servers and live sessions are not tested.
 
 ## 🌐 Explore the Ecosystem
 
